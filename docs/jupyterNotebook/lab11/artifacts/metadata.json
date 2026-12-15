@@ -1,0 +1,37 @@
+{
+  "model_name": "iris-decision-tree",
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-06T14:05:07.953757+00:00",
+  "features": [
+    "sepal_length",
+    "sepal_width",
+    "petal_length",
+    "petal_width"
+  ],
+  "classes": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "best_params": {
+    "clf__criterion": "gini",
+    "clf__max_depth": 4,
+    "clf__min_samples_leaf": 1
+  },
+  "metrics": {
+    "cv_f1_macro": 0.9413,
+    "test_accuracy": 0.9333,
+    "test_f1_macro": 0.9333
+  },
+  "feature_importances": {
+    "sepal_length": 0.0063,
+    "sepal_width": 0.0169,
+    "petal_length": 0.5656,
+    "petal_width": 0.4112
+  },
+  "environment": {
+    "python": "3.13.18",
+    "scikit_learn": "1.9.1"
+  },
+  "model_sha256": "a74e97519ed924eb4496a8fa74a8ac9dac32e149444b6c85bd6f5cfbd1631ffa"
+}

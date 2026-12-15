@@ -1,0 +1,51 @@
+# ============================================================================
+# Orquestra os 3 containers:   gateway  ->  model-service      gateway -> db
+# Subir:     docker compose up --build
+# Derrubar:  docker compose down            (use -v para apagar o volume do banco)
+# Pré-requisito: ter rodado `python training/train.py` (pasta ../artifacts)
+# ============================================================================
+services:
+
+  db:                                   # banco de dados PostgreSQL
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: iris
+      POSTGRES_PASSWORD: iris_pwd       # em produção: use secrets, não texto puro
+      POSTGRES_DB: irisdb
+    volumes:
+      - pgdata:/var/lib/postgresql/data # dados sobrevivem a reinícios do container
+    healthcheck:                        # "pronto" = aceita conexões
+      test: ["CMD-SHELL", "pg_isready -U iris -d irisdb"]
+      interval: 5s
+      retries: 10
+
+  model-service:                        # API INTERNA de inferência
+    build: ./model_service
+    environment:
+      ARTIFACTS_DIR: /artifacts
+    volumes:
+      - ../artifacts:/artifacts:ro      # modelo montado SOMENTE LEITURA
+    expose:
+      - "9000"                          # visível só na rede interna do compose
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:9000/health')"]
+      interval: 5s
+      retries: 10
+
+  gateway:                              # API PÚBLICA
+    build: ./gateway
+    environment:
+      # "model-service" e "db" são nomes DNS da rede interna do compose
+      MODEL_SERVICE_URL: http://model-service:9000
+      DATABASE_URL: postgresql+psycopg2://iris:iris_pwd@db:5432/irisdb
+      API_KEY: dev-key
+    ports:
+      - "8000:8000"                     # única porta publicada para o host
+    depends_on:                         # só inicia quando as dependências estão saudáveis
+      db:
+        condition: service_healthy
+      model-service:
+        condition: service_healthy
+
+volumes:
+  pgdata:

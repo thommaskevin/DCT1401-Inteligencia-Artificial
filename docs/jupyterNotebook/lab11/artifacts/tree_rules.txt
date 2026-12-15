@@ -1,0 +1,19 @@
+|--- petal_length <= 2.45
+|   |--- class: 0
+|--- petal_length >  2.45
+|   |--- petal_width <= 1.65
+|   |   |--- petal_length <= 4.95
+|   |   |   |--- class: 1
+|   |   |--- petal_length >  4.95
+|   |   |   |--- sepal_length <= 6.15
+|   |   |   |   |--- class: 1
+|   |   |   |--- sepal_length >  6.15
+|   |   |   |   |--- class: 2
+|   |--- petal_width >  1.65
+|   |   |--- petal_length <= 4.85
+|   |   |   |--- sepal_width <= 3.00
+|   |   |   |   |--- class: 2
+|   |   |   |--- sepal_width >  3.00
+|   |   |   |   |--- class: 1
+|   |   |--- petal_length >  4.85
+|   |   |   |--- class: 2

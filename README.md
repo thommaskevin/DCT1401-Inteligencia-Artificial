@@ -1,36 +1,29 @@
 # DCT1401 – Inteligência Artificial
 
-
- ### Tecnologias e Ferramentas
-
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)](https://jupyter.org/)
-[![NumPy](https://img.shields.io/badge/NumPy-Latest-013243?logo=numpy)](https://numpy.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-Latest-150458?logo=pandas)](https://pandas.pydata.org/)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-Latest-11557c?logo=plotly)](https://matplotlib.org/)
-[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Latest-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-Latest-EE4C2C?logo=pytorch)](https://pytorch.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-Latest-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
-
-</div>
+[![NumPy](https://img.shields.io/badge/NumPy-Library-013243?logo=numpy)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Library-150458?logo=pandas)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-Library-11557c?logo=matplotlib)](https://matplotlib.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Library-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-Library-EE4C2C?logo=pytorch)](https://pytorch.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-Framework-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
 
 ---
 
+## Docente
 
-## Thommas Kevin Sales Flores
+**Thommas Kevin Sales Flores**
 
-**Professor Assistente | Departamento de Computação e Tecnologia (DCT)**
+Professor Assistente | Departamento de Computação e Tecnologia (DCT)
 
-Universidade Federal do Rio Grande do Norte (UFRN)
-
+Universidade Federal do Rio Grande do Norte (UFRN)  
 Centro de Ensino Superior do Seridó (CERES) – Caicó/RN
 
+- **Currículo Lattes:** [CNPq](http://lattes.cnpq.br/0630479458408181)
+- **Contato:** [thommas.flores@ufrn.br](mailto:thommas.flores@ufrn.br)
 
-
-
-[**Currículo Lattes (CNPq)**](http://lattes.cnpq.br/0630479458408181)
-
-**Contato:** [thommas.flores@ufrn.br](mailto\:thommas.flores@ufrn.br)
+---
 
 ## Sobre a disciplina
 
@@ -55,21 +48,33 @@ As atividades práticas utilizam ferramentas e bibliotecas do ecossistema Python
 - Redução de dimensionalidade: PCA e t-SNE.
 - Desenvolvimento e disponibilização de modelos com FastAPI.
 
+---
+
 ## Organização dos conteúdos
+
+Os materiais da disciplina estão organizados por unidades temáticas. Cada aula pode disponibilizar apresentações, videoaulas, notebooks e materiais complementares.
+
+### Legenda dos materiais
+
+| Recurso | Descrição |
+|---|---|
+| 📊 Slides | Apresentações disponibilizadas no Canva |
+| 🎥 Videoaula | Aulas gravadas e disponibilizadas no YouTube |
+| 💻 Notebook | Notebooks Jupyter disponibilizados no GitHub |
+| 📁 Dataset | Conjuntos de dados utilizados nas atividades práticas |
+| 📖 Apostila | Materiais complementares de estudo |
 
 ### Unidade 01 – Fundamentos e Engenharia de Dados
 
-| Aula | Conteúdo                                                         | Material                                   |
-| ---- | ---------------------------------------------------------------- | ------------------------------------------ |
-| #01  | Apresentação da disciplina e conceito de Inteligência Artificial | [Vídeo aula](https://youtu.be/smrJAMUYau0) |
-| #02  | Taxonomia da Inteligência Artificial                             | [Vídeo aula](https://youtu.be/SUMYjIo_GMk) |
-| #03  | Ciclo de vida da IA, coleta e limpeza dos dados                  | [Vídeo aula](https://youtu.be/72p-mRMYsCU) |
-| #04  | Laboratório Prático I: Coleta e limpeza dos dados                | [Vídeo aula](https://youtu.be/RQPXzkXAhc4) |
+| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+|---|---|---|---|---|
+| #01 | Apresentação da disciplina e conceito de Inteligência Artificial | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/smrJAMUYau0) | - |
+| #02 | Taxonomia da Inteligência Artificial | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/SUMYjIo_GMk) | - |
+| #03 | Ciclo de vida da IA, coleta e limpeza dos dados | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/72p-mRMYsCU) | - |
+| #04 | Laboratório Prático I: Coleta e limpeza dos dados | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/RQPXzkXAhc4) | [Notebook](LINK_GITHUB) · [Dataset](LINK_DATASET) |
 
-**Materiais complementares:**
+**Material complementar:**
 
-- Laboratório prático 01 – Jupyter Notebook.
-- Laboratório prático 01 – Dados.
 - Apostila 01 – Engenharia e Preparação de Dados.
 
 **Atividade 01 – Análise de Dados**
@@ -80,17 +85,17 @@ Período: 26/08/2026 a 13/09/2026.
 
 ### Unidade 02 – Sistemas Especialistas e Aprendizado Supervisionado
 
-| Aula | Conteúdo                                        | Material                                   |
-| ---- | ----------------------------------------------- | ------------------------------------------ |
-| #05  | Sistemas especialistas                          | [Vídeo aula](https://youtu.be/Lv7sNqJZAqs) |
-| #05  | Laboratório Prático: Sistemas Especialistas     | [Vídeo aula](https://youtu.be/AcCJExMC-A8) |
-| #06  | Árvores de decisão                              | [Vídeo aula](https://youtu.be/WqTHI3nQICE) |
-| #06  | Laboratório Prático: Árvores de Decisão         | [Vídeo aula](https://youtu.be/lqCFLytnYcM) |
-| #07  | Florestas aleatórias                            | [Vídeo aula](https://youtu.be/2OeVSanHz7Q) |
-| #07  | Laboratório Prático I: Bagging                  | Material prático                           |
-| #07  | Laboratório Prático II: Boosting e Stacking     | Material prático                           |
-| #08  | Avaliação de modelos de IA                      | [Vídeo aula](https://youtu.be/bXySRa7OC3k) |
-| #08  | Laboratório Prático: Avaliação de modelos de IA | [Vídeo aula](https://youtu.be/2oF274Ti2BA) |
+| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+|---|---|---|---|---|
+| #05 | Sistemas especialistas | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/Lv7sNqJZAqs) | - |
+| #05 | Laboratório Prático: Sistemas Especialistas | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/AcCJExMC-A8) | [Notebook](LINK_GITHUB) |
+| #06 | Árvores de decisão | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/WqTHI3nQICE) | - |
+| #06 | Laboratório Prático: Árvores de Decisão | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/lqCFLytnYcM) | [Notebook](LINK_GITHUB) |
+| #07 | Florestas aleatórias | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/2OeVSanHz7Q) | - |
+| #07 | Laboratório Prático I: Bagging | [Canva](LINK_CANVA) | - | [Notebook](LINK_GITHUB) |
+| #07 | Laboratório Prático II: Boosting e Stacking | [Canva](LINK_CANVA) | - | [Notebook](LINK_GITHUB) |
+| #08 | Avaliação de modelos de IA | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/bXySRa7OC3k) | - |
+| #08 | Laboratório Prático: Avaliação de modelos de IA | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/2oF274Ti2BA) | [Notebook](LINK_GITHUB) |
 
 **Atividade 02 – Modelos Especialistas Baseados em Regras e Dados**
 
@@ -100,11 +105,11 @@ Período: 05/10/2026 a 26/10/2026.
 
 ### Unidade 03 – Redes Neurais Artificiais
 
-| Aula | Conteúdo                                       | Material                                   |
-| ---- | ---------------------------------------------- | ------------------------------------------ |
-| #09  | Redes neurais artificiais                      | [Vídeo aula](https://youtu.be/B4hctmQqbWs) |
-| #10  | Redes neurais artificiais: aprofundamento      | Material da aula                           |
-| #11  | Laboratório Prático: Redes Neurais Artificiais | Jupyter Notebook – PyTorch                 |
+| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+|---|---|---|---|---|
+| #09 | Redes neurais artificiais | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/B4hctmQqbWs) | - |
+| #10 | Redes neurais artificiais: aprofundamento | [Canva](LINK_CANVA) | - | - |
+| #11 | Laboratório Prático: Redes Neurais Artificiais | [Canva](LINK_CANVA) | - | [Notebook PyTorch](LINK_GITHUB) |
 
 **Atividade 03 – Redes Neurais com PyTorch**
 
@@ -114,14 +119,14 @@ Período: 26/10/2026 a 23/11/2026.
 
 ### Unidade 04 – Aprendizado Não Supervisionado
 
-| Aula | Conteúdo                                     | Material                                             |
-| ---- | -------------------------------------------- | ---------------------------------------------------- |
-| #12  | Algoritmos de agrupamento – Parte 1          | [Vídeo aula – Parte 1](https://youtu.be/j7bqqz21ZYo) |
-| #12  | Algoritmos de agrupamento – Parte 2          | [Vídeo aula – Parte 2](https://youtu.be/N7yyKhHDVYU) |
-| #12  | Laboratório Prático: Técnicas de Agrupamento | [Vídeo aula](https://youtu.be/hEC-ItMIlgo)           |
-| #12  | Redução de dimensionalidade: PCA             | [Vídeo aula](https://youtu.be/FJHaO51GQGk)           |
-| #13  | Redução de dimensionalidade: t-SNE           | Material da aula                                     |
-| #14  | Laboratório Prático: PCA e t-SNE             | Jupyter Notebook – PCA e t-SNE                       |
+| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+|---|---|---|---|---|
+| #12 | Algoritmos de agrupamento – Parte 1 | [Canva](LINK_CANVA) | [YouTube – Parte 1](https://youtu.be/j7bqqz21ZYo) | - |
+| #12 | Algoritmos de agrupamento – Parte 2 | [Canva](LINK_CANVA) | [YouTube – Parte 2](https://youtu.be/N7yyKhHDVYU) | - |
+| #12 | Laboratório Prático: Técnicas de Agrupamento | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/hEC-ItMIlgo) | [Notebook](LINK_GITHUB) |
+| #12 | Redução de dimensionalidade: PCA | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/FJHaO51GQGk) | - |
+| #13 | Redução de dimensionalidade: t-SNE | [Canva](LINK_CANVA) | - | - |
+| #14 | Laboratório Prático: PCA e t-SNE | [Canva](LINK_CANVA) | - | [Notebook PCA e t-SNE](LINK_GITHUB) |
 
 **Atividade 04 – Redução de Dimensionalidade e Agrupamento**
 
@@ -131,40 +136,42 @@ Período: 03/12/2026 a 13/12/2026.
 
 ### Unidade 05 – Deploy de Modelos de Inteligência Artificial
 
-| Aula | Conteúdo                                           | Material |
-| ---- | -------------------------------------------------- | -------- |
-| #15  | Pipeline de deploy de Machine Learning com FastAPI | FastAPI  |
+| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+|---|---|---|---|---|
+| #15 | Pipeline de deploy de Machine Learning com FastAPI | [Canva](LINK_CANVA) | - | [Exemplos e códigos](LINK_GITHUB) |
 
-**Materiais complementares:**
+**Material complementar:**
 
 - Apostila – Deploy de modelos de Machine Learning.
 - Exemplos práticos de implementação de APIs para modelos de IA.
 
 ---
 
-## Ferramentas e tecnologias
-
-As atividades práticas da disciplina utilizam ferramentas e bibliotecas voltadas ao desenvolvimento de soluções de Inteligência Artificial.
-
-| Ferramenta       | Aplicação                                    |
-| ---------------- | -------------------------------------------- |
-| Python           | Linguagem de programação                     |
-| Jupyter Notebook | Desenvolvimento e experimentação             |
-| NumPy            | Computação numérica                          |
-| Pandas           | Manipulação e análise de dados               |
-| Matplotlib       | Visualização de dados                        |
-| Scikit-learn     | Algoritmos de aprendizado de máquina         |
-| PyTorch          | Desenvolvimento de redes neurais             |
-| FastAPI          | Disponibilização de modelos por meio de APIs |
-
 ## Atividades avaliativas
 
-| Atividade | Descrição                                        | Período       |
-| --------- | ------------------------------------------------ | ------------- |
-| 01        | Análise de Dados                                 | 26/08 a 13/09 |
-| 02        | Modelos Especialistas Baseados em Regras e Dados | 05/10 a 26/10 |
-| 03        | Redes Neurais com PyTorch                        | 26/10 a 23/11 |
-| 04        | Redução de Dimensionalidade e Agrupamento        | 03/12 a 13/12 |
+| Atividade | Descrição | Período |
+|---|---|---|
+| 01 | Análise de Dados | 26/08 a 13/09 |
+| 02 | Modelos Especialistas Baseados em Regras e Dados | 05/10 a 26/10 |
+| 03 | Redes Neurais com PyTorch | 26/10 a 23/11 |
+| 04 | Redução de Dimensionalidade e Agrupamento | 03/12 a 13/12 |
+
+---
+
+## Ferramentas e tecnologias
+
+As atividades práticas utilizam ferramentas e bibliotecas do ecossistema Python para análise de dados, desenvolvimento de modelos de aprendizado de máquina e implementação de soluções inteligentes.
+
+| Ferramenta | Aplicação |
+|---|---|
+| Python | Linguagem de programação |
+| Jupyter Notebook | Desenvolvimento e experimentação |
+| NumPy | Computação numérica |
+| Pandas | Manipulação e análise de dados |
+| Matplotlib | Visualização de dados |
+| Scikit-learn | Algoritmos de aprendizado de máquina |
+| PyTorch | Desenvolvimento de redes neurais |
+| FastAPI | Disponibilização de modelos por meio de APIs |
 
 ## Objetivos de aprendizagem
 
@@ -177,3 +184,21 @@ Ao final da disciplina, espera-se que os estudantes sejam capazes de:
 5. Aplicar técnicas de aprendizado supervisionado e não supervisionado.
 6. Avaliar e comparar o desempenho de modelos de IA.
 7. Implementar pipelines para disponibilização de modelos de aprendizado de máquina.
+
+---
+
+## Referências e materiais de estudo
+
+Os materiais de apoio, apresentações, videoaulas e notebooks estão vinculados às respectivas aulas e unidades deste repositório.
+
+Recomenda-se acompanhar a sequência de conteúdos e realizar os experimentos práticos disponibilizados ao longo da disciplina.
+
+---
+
+**Universidade Federal do Rio Grande do Norte – UFRN**  
+**Centro de Ensino Superior do Seridó – CERES**  
+**Departamento de Computação e Tecnologia – DCT**
+
+**DCT1401 – Inteligência Artificial**
+
+Docente: Thommas Kevin Sales Flores
