@@ -66,7 +66,7 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 ### Unidade 01 – Fundamentos e Engenharia de Dados
 
-| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+| Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
 | #01 | Apresentação da disciplina e conceito de Inteligência Artificial | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2001%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/smrJAMUYau0) | - |
 | #02 | Taxonomia da Inteligência Artificial | [Slide](LINK_Slide) | [YouTube](https://youtu.be/SUMYjIo_GMk) | - |
@@ -85,7 +85,7 @@ Período: 26/08/2026 a 13/09/2026.
 
 ### Unidade 02 – Sistemas Especialistas e Aprendizado Supervisionado
 
-| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+| Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
 | #05 | Sistemas especialistas | [Slide](LINK_Slide) | [YouTube](https://youtu.be/Lv7sNqJZAqs) | - |
 | #05 | Laboratório Prático: Sistemas Especialistas | [Slide](LINK_Slide) | [YouTube](https://youtu.be/AcCJExMC-A8) | [Notebook](LINK_GITHUB) |
@@ -105,7 +105,7 @@ Período: 05/10/2026 a 26/10/2026.
 
 ### Unidade 03 – Redes Neurais Artificiais
 
-| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+| Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
 | #09 | Redes neurais artificiais | [Slide](LINK_Slide) | [YouTube](https://youtu.be/B4hctmQqbWs) | - |
 | #10 | Redes neurais artificiais: aprofundamento | [Slide](LINK_Slide) | - | - |
@@ -119,7 +119,7 @@ Período: 26/10/2026 a 23/11/2026.
 
 ### Unidade 04 – Aprendizado Não Supervisionado
 
-| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+| Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
 | #12 | Algoritmos de agrupamento – Parte 1 | [Slide](LINK_Slide) | [YouTube – Parte 1](https://youtu.be/j7bqqz21ZYo) | - |
 | #12 | Algoritmos de agrupamento – Parte 2 | [Slide](LINK_Slide) | [YouTube – Parte 2](https://youtu.be/N7yyKhHDVYU) | - |
@@ -136,7 +136,7 @@ Período: 03/12/2026 a 13/12/2026.
 
 ### Unidade 05 – Deploy de Modelos de Inteligência Artificial
 
-| Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
+| Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
 | #15 | Pipeline de deploy de Machine Learning com FastAPI | [Slide](LINK_Slide) | - | [Exemplos e códigos](LINK_GITHUB) |
 
