@@ -13,17 +13,21 @@
 
 ## Docente
 
-**Thommas Kevin Sales Flores**
+**Dr. Thommas K. S. Flores**
 
-Professor Assistente | Departamento de Computação e Tecnologia (DCT)
+*Professor Assistente*
+
+
+Departamento de Computação e Tecnologia (DCT)
 
 Universidade Federal do Rio Grande do Norte (UFRN)  
+
 Centro de Ensino Superior do Seridó (CERES) – Caicó/RN
 
 - **Currículo Lattes:** [CNPq](http://lattes.cnpq.br/0630479458408181)
 - **Contato:** [thommas.flores@ufrn.br](mailto:thommas.flores@ufrn.br)
 
----
+
 
 ## Sobre a disciplina
 
@@ -48,7 +52,21 @@ As atividades práticas utilizam ferramentas e bibliotecas do ecossistema Python
 - Redução de dimensionalidade: PCA e t-SNE.
 - Desenvolvimento e disponibilização de modelos com FastAPI.
 
----
+
+
+## Objetivos de aprendizagem
+
+Ao final da disciplina, espera-se que os estudantes sejam capazes de:
+
+1. Compreender os fundamentos e as principais áreas da Inteligência Artificial.
+2. Realizar coleta, exploração, preparação e análise de dados.
+3. Implementar sistemas especialistas e algoritmos de aprendizado de máquina.
+4. Desenvolver e treinar redes neurais artificiais utilizando PyTorch.
+5. Aplicar técnicas de aprendizado supervisionado e não supervisionado.
+6. Avaliar e comparar o desempenho de modelos de IA.
+7. Implementar pipelines para disponibilização de modelos de aprendizado de máquina.
+
+
 
 ## Organização dos conteúdos
 
@@ -132,7 +150,7 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 | #12 | Laboratório Prático: Técnicas de Agrupamento | - | [YouTube](https://youtu.be/hEC-ItMIlgo) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab07/07_lab_IA.ipynb) |
 | #12 | Redução de dimensionalidade: PCA | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2011%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/FJHaO51GQGk) | - |
 | #13 | Redução de dimensionalidade: t-SNE | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2012%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | - | - |
-| #14 | Laboratório Prático: PCA e t-SNE | - | - | [Notebook PCA e t-SNE](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab08/08_lab_IA.ipynb) |
+| #14 | Laboratório Prático: PCA e t-SNE | - | - | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab08/08_lab_IA.ipynb) |
 
 **Atividade 04 – Redução de Dimensionalidade e Agrupamento**
 
@@ -147,7 +165,7 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 | Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
 | #15 | Pipeline de deploy de Machine Learning com FastAPI  - Parte 1  | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2013%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/x6rPBWslpp8?si=5tHhnDq98PuBH58S) | [Exemplos e códigos](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/tree/main/docs/jupyterNotebook/lab09) |
-| #16 | Pipeline de deploy de Machine Learning com FastAPI - Parte 2 | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2013%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/GlxhCunFlY4?si=GrWwo6YTjB0Q_DoI) | [Exemplos e códigos](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/tree/main/docs/jupyterNotebook/lab09) |
+| #16 | Pipeline de deploy de Machine Learning com FastAPI - Parte 2 | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2013%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/GlxhCunFlY4?si=GrWwo6YTjB0Q_DoI) | - |
 
 **Material complementar:**
 
@@ -158,36 +176,6 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 
 ---
-
-## Ferramentas e tecnologias
-
-As atividades práticas utilizam ferramentas e bibliotecas do ecossistema Python para análise de dados, desenvolvimento de modelos de aprendizado de máquina e implementação de soluções inteligentes.
-
-| Ferramenta | Aplicação |
-|---|---|
-| Python | Linguagem de programação |
-| Jupyter Notebook | Desenvolvimento e experimentação |
-| NumPy | Computação numérica |
-| Pandas | Manipulação e análise de dados |
-| Matplotlib | Visualização de dados |
-| Scikit-learn | Algoritmos de aprendizado de máquina |
-| PyTorch | Desenvolvimento de redes neurais |
-| FastAPI | Disponibilização de modelos por meio de APIs |
-
-## Objetivos de aprendizagem
-
-Ao final da disciplina, espera-se que os estudantes sejam capazes de:
-
-1. Compreender os fundamentos e as principais áreas da Inteligência Artificial.
-2. Realizar coleta, exploração, preparação e análise de dados.
-3. Implementar sistemas especialistas e algoritmos de aprendizado de máquina.
-4. Desenvolver e treinar redes neurais artificiais utilizando PyTorch.
-5. Aplicar técnicas de aprendizado supervisionado e não supervisionado.
-6. Avaliar e comparar o desempenho de modelos de IA.
-7. Implementar pipelines para disponibilização de modelos de aprendizado de máquina.
-
----
-
 
 ## Referências bibliográficas
 
