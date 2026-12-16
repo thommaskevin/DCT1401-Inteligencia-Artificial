@@ -101,7 +101,9 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 **Atividade 02 – Modelos Especialistas Baseados em Regras e Dados**
 
-Período: 05/10/2026 a 26/10/2026.
+- [Atividade 02 - Avaliação Comparativa de Modelos: Sistema Especialista, Árvore de Decisão e Ensemble Learning](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/atividade_02.pdf)
+
+- [Melhor Relatório](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/melhorTrabalho/atividade_02.pdf)
 
 ---
 
@@ -109,9 +111,9 @@ Período: 05/10/2026 a 26/10/2026.
 
 | Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
-| #09 | Redes neurais artificiais | [Slide](LINK_Slide) | [YouTube](https://youtu.be/B4hctmQqbWs) | - |
-| #10 | Redes neurais artificiais: aprofundamento | [Slide](LINK_Slide) | - | - |
-| #11 | Laboratório Prático: Redes Neurais Artificiais | [Slide](LINK_Slide) | - | [Notebook PyTorch](LINK_GITHUB) |
+| #09 | Redes neurais artificiais | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2009%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/B4hctmQqbWs) | - |
+| #10 | Redes neurais artificiais: continuação | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2009%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/B4hctmQqbWs) | - |
+| #11 | Laboratório Prático: Redes Neurais Artificiais | - | - | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab06/06_lab_IA.ipynb) |
 
 **Atividade 03 – Redes Neurais com PyTorch**
 
