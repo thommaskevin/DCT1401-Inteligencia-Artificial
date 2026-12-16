@@ -69,9 +69,9 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 | Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
 | #01 | Apresentação da disciplina e conceito de Inteligência Artificial | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2001%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/smrJAMUYau0) | - |
-| #02 | Taxonomia da Inteligência Artificial | [Slide](LINK_Slide) | [YouTube](https://youtu.be/SUMYjIo_GMk) | - |
-| #03 | Ciclo de vida da IA, coleta e limpeza dos dados | [Slide](LINK_Slide) | [YouTube](https://youtu.be/72p-mRMYsCU) | - |
-| #04 | Laboratório Prático I: Coleta e limpeza dos dados | [Slide](LINK_Slide) | [YouTube](https://youtu.be/RQPXzkXAhc4) | [Notebook](LINK_GITHUB) · [Dataset](LINK_DATASET) |
+| #02 | Taxonomia da Inteligência Artificial | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2002%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/SUMYjIo_GMk) | - |
+| #03 | Ciclo de vida da IA, coleta e limpeza dos dados | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2003%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/72p-mRMYsCU) | - |
+| #04 | Laboratório Prático I: Coleta e limpeza dos dados | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2004%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/RQPXzkXAhc4) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab01/01_lab_IA.ipynb) · [Dataset](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab01/dados_imoveis.csv) |
 
 **Material complementar:**
 
