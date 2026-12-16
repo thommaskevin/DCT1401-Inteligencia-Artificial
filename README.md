@@ -75,11 +75,17 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 **Material complementar:**
 
-- Apostila 01 – Engenharia e Preparação de Dados.
+- [Apostila 01 – Engenharia e Preparação de Dados.](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/apostilas/Apostila%20-%20Engenharia%20Preparacao%20de%20Dados.pdf)
 
 **Atividade 01 – Análise de Dados**
 
-Período: 26/08/2026 a 13/09/2026.
+- [Atividade 01 - Análise Exploratória e Preparação de Dados para Modelos de Aprendizado de Máquina](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/atividade_01.pdf)
+
+- [Melhor Trabalho - Atividade 01](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/atividade_01.pdf)
+
+
+
+
 
 ---
 
