@@ -117,7 +117,9 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 **Atividade 03 – Redes Neurais com PyTorch**
 
-Período: 26/10/2026 a 23/11/2026.
+- [Atividade 03 - Redes Neurais Artificiais com PyTorch: Classificação, Regressão](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/atividade_03.pdf)
+
+- [Melhor Relatório](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/melhorTrabalho/atividade_03.pdf)
 
 ---
 
@@ -125,16 +127,18 @@ Período: 26/10/2026 a 23/11/2026.
 
 | Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
-| #12 | Algoritmos de agrupamento – Parte 1 | [Slide](LINK_Slide) | [YouTube – Parte 1](https://youtu.be/j7bqqz21ZYo) | - |
-| #12 | Algoritmos de agrupamento – Parte 2 | [Slide](LINK_Slide) | [YouTube – Parte 2](https://youtu.be/N7yyKhHDVYU) | - |
-| #12 | Laboratório Prático: Técnicas de Agrupamento | [Slide](LINK_Slide) | [YouTube](https://youtu.be/hEC-ItMIlgo) | [Notebook](LINK_GITHUB) |
-| #12 | Redução de dimensionalidade: PCA | [Slide](LINK_Slide) | [YouTube](https://youtu.be/FJHaO51GQGk) | - |
-| #13 | Redução de dimensionalidade: t-SNE | [Slide](LINK_Slide) | - | - |
-| #14 | Laboratório Prático: PCA e t-SNE | [Slide](LINK_Slide) | - | [Notebook PCA e t-SNE](LINK_GITHUB) |
+| #12 | Algoritmos de agrupamento – Parte 1 | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2010%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube – Parte 1](https://youtu.be/j7bqqz21ZYo) | - |
+| #12 | Algoritmos de agrupamento – Parte 2 | - | [YouTube – Parte 2](https://youtu.be/N7yyKhHDVYU) | - |
+| #12 | Laboratório Prático: Técnicas de Agrupamento | - | [YouTube](https://youtu.be/hEC-ItMIlgo) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab07/07_lab_IA.ipynb) |
+| #12 | Redução de dimensionalidade: PCA | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2011%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/FJHaO51GQGk) | - |
+| #13 | Redução de dimensionalidade: t-SNE | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2012%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | - | - |
+| #14 | Laboratório Prático: PCA e t-SNE | - | - | [Notebook PCA e t-SNE](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab08/08_lab_IA.ipynb) |
 
 **Atividade 04 – Redução de Dimensionalidade e Agrupamento**
 
-Período: 03/12/2026 a 13/12/2026.
+- [Atividade 04 - Redução de Dimensionalidade (PCA e t-SNE) e Agrupamento de Imagens de Resíduos](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/atividade_04.pdf)
+
+- [Melhor Relatório](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/melhorTrabalho/atividade_04.pdf)
 
 ---
 
@@ -142,23 +146,16 @@ Período: 03/12/2026 a 13/12/2026.
 
 | Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
-| #15 | Pipeline de deploy de Machine Learning com FastAPI | [Slide](LINK_Slide) | - | [Exemplos e códigos](LINK_GITHUB) |
+| #15 | Pipeline de deploy de Machine Learning com FastAPI  - Parte 1  | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2013%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/x6rPBWslpp8?si=5tHhnDq98PuBH58S) | [Exemplos e códigos](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/tree/main/docs/jupyterNotebook/lab09) |
+| #16 | Pipeline de deploy de Machine Learning com FastAPI - Parte 2 | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2013%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/GlxhCunFlY4?si=GrWwo6YTjB0Q_DoI) | [Exemplos e códigos](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/tree/main/docs/jupyterNotebook/lab09) |
 
 **Material complementar:**
 
-- Apostila – Deploy de modelos de Machine Learning.
-- Exemplos práticos de implementação de APIs para modelos de IA.
 
----
+- [Apostila - Engenharia Preparacao de Dados](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/apostilas/Apostila%20-%20Engenharia%20Preparacao%20de%20Dados.pdf)
 
-## Atividades avaliativas
+- [Apostila - ML em Producao com FastAPI](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/apostilas/Apostila%20-%20ML%20em%20Producao%20com%20FastAPI.pdf)
 
-| Atividade | Descrição | Período |
-|---|---|---|
-| 01 | Análise de Dados | 26/08 a 13/09 |
-| 02 | Modelos Especialistas Baseados em Regras e Dados | 05/10 a 26/10 |
-| 03 | Redes Neurais com PyTorch | 26/10 a 23/11 |
-| 04 | Redução de Dimensionalidade e Agrupamento | 03/12 a 13/12 |
 
 ---
 
@@ -191,18 +188,15 @@ Ao final da disciplina, espera-se que os estudantes sejam capazes de:
 
 ---
 
-## Referências e materiais de estudo
 
-Os materiais de apoio, apresentações, videoaulas e notebooks estão vinculados às respectivas aulas e unidades deste repositório.
+## Referências bibliográficas
 
-Recomenda-se acompanhar a sequência de conteúdos e realizar os experimentos práticos disponibilizados ao longo da disciplina.
+1. RUSSELL, Stuart; NORVIG, Peter. *Artificial Intelligence: A Modern Approach*. 4. ed. Pearson, 2021. [Link](https://www.pearson.com/en-us/subject-catalog/p/artificial-intelligence-a-modernapproach/P200000003500/9780134610993).
 
----
+2. GÉRON, Aurélien. *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*. 3. ed. O'Reilly Media, 2022. [Link](https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/).
 
-**Universidade Federal do Rio Grande do Norte – UFRN**  
-**Centro de Ensino Superior do Seridó – CERES**  
-**Departamento de Computação e Tecnologia – DCT**
+3. HASTIE, Trevor; TIBSHIRANI, Robert; FRIEDMAN, Jerome. *The Elements of Statistical Learning: Data Mining, Inference, and Prediction*. 2. ed. Springer, 2009. [DOI](https://doi.org/10.1007/978-0-387-84858-7).
 
-**DCT1401 – Inteligência Artificial**
+4. GOODFELLOW, Ian; BENGIO, Yoshua; COURVILLE, Aaron. *Deep Learning*. Cambridge: MIT Press, 2016. [Livro online](https://www.deeplearningbook.org/).
 
-Docente: Thommas Kevin Sales Flores
+5. SCULLEY, D. et al. Hidden Technical Debt in Machine Learning Systems. In: *Advances in Neural Information Processing Systems (NeurIPS)*, 2015, p. 2503–2511. [Link](https://research.google/pubs/hidden-technical-debt-in-machine-learning-systems/).
