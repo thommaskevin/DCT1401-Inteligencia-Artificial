@@ -58,7 +58,7 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 | Recurso | Descrição |
 |---|---|
-| 📊 Slides | Apresentações disponibilizadas no Canva |
+| 📊 Slides | Apresentações disponibilizadas|
 | 🎥 Videoaula | Aulas gravadas e disponibilizadas no YouTube |
 | 💻 Notebook | Notebooks Jupyter disponibilizados no GitHub |
 | 📁 Dataset | Conjuntos de dados utilizados nas atividades práticas |
@@ -68,10 +68,10 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 | Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
 |---|---|---|---|---|
-| #01 | Apresentação da disciplina e conceito de Inteligência Artificial | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/smrJAMUYau0) | - |
-| #02 | Taxonomia da Inteligência Artificial | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/SUMYjIo_GMk) | - |
-| #03 | Ciclo de vida da IA, coleta e limpeza dos dados | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/72p-mRMYsCU) | - |
-| #04 | Laboratório Prático I: Coleta e limpeza dos dados | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/RQPXzkXAhc4) | [Notebook](LINK_GITHUB) · [Dataset](LINK_DATASET) |
+| #01 | Apresentação da disciplina e conceito de Inteligência Artificial | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2001%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/smrJAMUYau0) | - |
+| #02 | Taxonomia da Inteligência Artificial | [Slide](LINK_Slide) | [YouTube](https://youtu.be/SUMYjIo_GMk) | - |
+| #03 | Ciclo de vida da IA, coleta e limpeza dos dados | [Slide](LINK_Slide) | [YouTube](https://youtu.be/72p-mRMYsCU) | - |
+| #04 | Laboratório Prático I: Coleta e limpeza dos dados | [Slide](LINK_Slide) | [YouTube](https://youtu.be/RQPXzkXAhc4) | [Notebook](LINK_GITHUB) · [Dataset](LINK_DATASET) |
 
 **Material complementar:**
 
@@ -87,15 +87,15 @@ Período: 26/08/2026 a 13/09/2026.
 
 | Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
 |---|---|---|---|---|
-| #05 | Sistemas especialistas | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/Lv7sNqJZAqs) | - |
-| #05 | Laboratório Prático: Sistemas Especialistas | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/AcCJExMC-A8) | [Notebook](LINK_GITHUB) |
-| #06 | Árvores de decisão | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/WqTHI3nQICE) | - |
-| #06 | Laboratório Prático: Árvores de Decisão | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/lqCFLytnYcM) | [Notebook](LINK_GITHUB) |
-| #07 | Florestas aleatórias | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/2OeVSanHz7Q) | - |
-| #07 | Laboratório Prático I: Bagging | [Canva](LINK_CANVA) | - | [Notebook](LINK_GITHUB) |
-| #07 | Laboratório Prático II: Boosting e Stacking | [Canva](LINK_CANVA) | - | [Notebook](LINK_GITHUB) |
-| #08 | Avaliação de modelos de IA | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/bXySRa7OC3k) | - |
-| #08 | Laboratório Prático: Avaliação de modelos de IA | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/2oF274Ti2BA) | [Notebook](LINK_GITHUB) |
+| #05 | Sistemas especialistas | [Slide](LINK_Slide) | [YouTube](https://youtu.be/Lv7sNqJZAqs) | - |
+| #05 | Laboratório Prático: Sistemas Especialistas | [Slide](LINK_Slide) | [YouTube](https://youtu.be/AcCJExMC-A8) | [Notebook](LINK_GITHUB) |
+| #06 | Árvores de decisão | [Slide](LINK_Slide) | [YouTube](https://youtu.be/WqTHI3nQICE) | - |
+| #06 | Laboratório Prático: Árvores de Decisão | [Slide](LINK_Slide) | [YouTube](https://youtu.be/lqCFLytnYcM) | [Notebook](LINK_GITHUB) |
+| #07 | Florestas aleatórias | [Slide](LINK_Slide) | [YouTube](https://youtu.be/2OeVSanHz7Q) | - |
+| #07 | Laboratório Prático I: Bagging | [Slide](LINK_Slide) | - | [Notebook](LINK_GITHUB) |
+| #07 | Laboratório Prático II: Boosting e Stacking | [Slide](LINK_Slide) | - | [Notebook](LINK_GITHUB) |
+| #08 | Avaliação de modelos de IA | [Slide](LINK_Slide) | [YouTube](https://youtu.be/bXySRa7OC3k) | - |
+| #08 | Laboratório Prático: Avaliação de modelos de IA | [Slide](LINK_Slide) | [YouTube](https://youtu.be/2oF274Ti2BA) | [Notebook](LINK_GITHUB) |
 
 **Atividade 02 – Modelos Especialistas Baseados em Regras e Dados**
 
@@ -107,9 +107,9 @@ Período: 05/10/2026 a 26/10/2026.
 
 | Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
 |---|---|---|---|---|
-| #09 | Redes neurais artificiais | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/B4hctmQqbWs) | - |
-| #10 | Redes neurais artificiais: aprofundamento | [Canva](LINK_CANVA) | - | - |
-| #11 | Laboratório Prático: Redes Neurais Artificiais | [Canva](LINK_CANVA) | - | [Notebook PyTorch](LINK_GITHUB) |
+| #09 | Redes neurais artificiais | [Slide](LINK_Slide) | [YouTube](https://youtu.be/B4hctmQqbWs) | - |
+| #10 | Redes neurais artificiais: aprofundamento | [Slide](LINK_Slide) | - | - |
+| #11 | Laboratório Prático: Redes Neurais Artificiais | [Slide](LINK_Slide) | - | [Notebook PyTorch](LINK_GITHUB) |
 
 **Atividade 03 – Redes Neurais com PyTorch**
 
@@ -121,12 +121,12 @@ Período: 26/10/2026 a 23/11/2026.
 
 | Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
 |---|---|---|---|---|
-| #12 | Algoritmos de agrupamento – Parte 1 | [Canva](LINK_CANVA) | [YouTube – Parte 1](https://youtu.be/j7bqqz21ZYo) | - |
-| #12 | Algoritmos de agrupamento – Parte 2 | [Canva](LINK_CANVA) | [YouTube – Parte 2](https://youtu.be/N7yyKhHDVYU) | - |
-| #12 | Laboratório Prático: Técnicas de Agrupamento | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/hEC-ItMIlgo) | [Notebook](LINK_GITHUB) |
-| #12 | Redução de dimensionalidade: PCA | [Canva](LINK_CANVA) | [YouTube](https://youtu.be/FJHaO51GQGk) | - |
-| #13 | Redução de dimensionalidade: t-SNE | [Canva](LINK_CANVA) | - | - |
-| #14 | Laboratório Prático: PCA e t-SNE | [Canva](LINK_CANVA) | - | [Notebook PCA e t-SNE](LINK_GITHUB) |
+| #12 | Algoritmos de agrupamento – Parte 1 | [Slide](LINK_Slide) | [YouTube – Parte 1](https://youtu.be/j7bqqz21ZYo) | - |
+| #12 | Algoritmos de agrupamento – Parte 2 | [Slide](LINK_Slide) | [YouTube – Parte 2](https://youtu.be/N7yyKhHDVYU) | - |
+| #12 | Laboratório Prático: Técnicas de Agrupamento | [Slide](LINK_Slide) | [YouTube](https://youtu.be/hEC-ItMIlgo) | [Notebook](LINK_GITHUB) |
+| #12 | Redução de dimensionalidade: PCA | [Slide](LINK_Slide) | [YouTube](https://youtu.be/FJHaO51GQGk) | - |
+| #13 | Redução de dimensionalidade: t-SNE | [Slide](LINK_Slide) | - | - |
+| #14 | Laboratório Prático: PCA e t-SNE | [Slide](LINK_Slide) | - | [Notebook PCA e t-SNE](LINK_GITHUB) |
 
 **Atividade 04 – Redução de Dimensionalidade e Agrupamento**
 
@@ -138,7 +138,7 @@ Período: 03/12/2026 a 13/12/2026.
 
 | Aula | Conteúdo | Slides | Videoaula | Laboratório / Materiais |
 |---|---|---|---|---|
-| #15 | Pipeline de deploy de Machine Learning com FastAPI | [Canva](LINK_CANVA) | - | [Exemplos e códigos](LINK_GITHUB) |
+| #15 | Pipeline de deploy de Machine Learning com FastAPI | [Slide](LINK_Slide) | - | [Exemplos e códigos](LINK_GITHUB) |
 
 **Material complementar:**
 
