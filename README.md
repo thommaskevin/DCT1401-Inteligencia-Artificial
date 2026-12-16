@@ -71,7 +71,7 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 | #01 | Apresentação da disciplina e conceito de Inteligência Artificial | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2001%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/smrJAMUYau0) | - |
 | #02 | Taxonomia da Inteligência Artificial | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2002%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/SUMYjIo_GMk) | - |
 | #03 | Ciclo de vida da IA, coleta e limpeza dos dados | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2003%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/72p-mRMYsCU) | - |
-| #04 | Laboratório Prático I: Coleta e limpeza dos dados | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2004%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/RQPXzkXAhc4) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab01/01_lab_IA.ipynb) · [Dataset](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab01/dados_imoveis.csv) |
+| #04 | Laboratório Prático I: Coleta e limpeza dos dados | - | [YouTube](https://youtu.be/RQPXzkXAhc4) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab01/01_lab_IA.ipynb) · [Dataset](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab01/dados_imoveis.csv) |
 
 **Material complementar:**
 
@@ -81,11 +81,7 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 - [Atividade 01 - Análise Exploratória e Preparação de Dados para Modelos de Aprendizado de Máquina](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/atividade_01.pdf)
 
-- [Melhor Trabalho - Atividade 01](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/atividade_01.pdf)
-
-
-
-
+- [Melhor Relatório](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/melhorTrabalho/atividade_01.pdf)
 
 ---
 
@@ -93,15 +89,15 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 | Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
-| #05 | Sistemas especialistas | [Slide](LINK_Slide) | [YouTube](https://youtu.be/Lv7sNqJZAqs) | - |
-| #05 | Laboratório Prático: Sistemas Especialistas | [Slide](LINK_Slide) | [YouTube](https://youtu.be/AcCJExMC-A8) | [Notebook](LINK_GITHUB) |
-| #06 | Árvores de decisão | [Slide](LINK_Slide) | [YouTube](https://youtu.be/WqTHI3nQICE) | - |
-| #06 | Laboratório Prático: Árvores de Decisão | [Slide](LINK_Slide) | [YouTube](https://youtu.be/lqCFLytnYcM) | [Notebook](LINK_GITHUB) |
-| #07 | Florestas aleatórias | [Slide](LINK_Slide) | [YouTube](https://youtu.be/2OeVSanHz7Q) | - |
-| #07 | Laboratório Prático I: Bagging | [Slide](LINK_Slide) | - | [Notebook](LINK_GITHUB) |
-| #07 | Laboratório Prático II: Boosting e Stacking | [Slide](LINK_Slide) | - | [Notebook](LINK_GITHUB) |
-| #08 | Avaliação de modelos de IA | [Slide](LINK_Slide) | [YouTube](https://youtu.be/bXySRa7OC3k) | - |
-| #08 | Laboratório Prático: Avaliação de modelos de IA | [Slide](LINK_Slide) | [YouTube](https://youtu.be/2oF274Ti2BA) | [Notebook](LINK_GITHUB) |
+| #05 | Sistemas especialistas | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2005%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/Lv7sNqJZAqs) | - |
+| #05 | Laboratório Prático: Sistemas Especialistas | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2005%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/AcCJExMC-A8) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab02/02_lab_IA.ipynb) |
+| #06 | Árvores de decisão | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2006%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/WqTHI3nQICE) | - |
+| #06 | Laboratório Prático: Árvores de Decisão | - | [YouTube](https://youtu.be/lqCFLytnYcM) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab03/03_lab_IA.ipynb.ipynb) |
+| #07 | Florestas aleatórias | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2007%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/2OeVSanHz7Q) | - |
+| #07 | Laboratório Prático I: Bagging | - | - | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab04/04_lab_IA.ipynb.ipynb) |
+| #07 | Laboratório Prático II: Boosting e Stacking | - | - | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab04/04_lab_IA.ipynb.ipynb) |
+| #08 | Avaliação de modelos de IA | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2008%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/bXySRa7OC3k) | - |
+| #08 | Laboratório Prático: Avaliação de modelos de IA | - | [YouTube](https://youtu.be/2oF274Ti2BA) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab05/05_lab_IA.ipynb) |
 
 **Atividade 02 – Modelos Especialistas Baseados em Regras e Dados**
 
