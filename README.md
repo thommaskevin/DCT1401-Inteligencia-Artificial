@@ -48,7 +48,7 @@ As atividades práticas utilizam ferramentas e bibliotecas do ecossistema Python
 - Florestas aleatórias e métodos de ensemble.
 - Avaliação de modelos de aprendizado de máquina.
 - Redes neurais artificiais.
-- Aprendizado não supervisionado e técnicas de agrupamento.
+- Aprendizado não supervisionado e técnicas de agrupamento (K-Means e DBScan).
 - Redução de dimensionalidade: PCA e t-SNE.
 - Desenvolvimento e disponibilização de modelos com FastAPI.
 
@@ -147,8 +147,8 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 
 | Aula | Conteúdo | Slides | Videoaula | Materiais Didáticos |
 |---|---|---|---|---|
-| #12 | Algoritmos de agrupamento – Parte 1 | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2010%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube (Parte 1)](https://youtu.be/j7bqqz21ZYo) | - |
-| #12 | Algoritmos de agrupamento – Parte 2 | - | [YouTube (Parte 2)](https://youtu.be/N7yyKhHDVYU) | - |
+| #12 | Algoritmos de agrupamento – Parte 1 | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2010%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube – Parte 1](https://youtu.be/j7bqqz21ZYo) | - |
+| #12 | Algoritmos de agrupamento – Parte 2 | - | [YouTube – Parte 2](https://youtu.be/N7yyKhHDVYU) | - |
 | #12 | Laboratório Prático: Técnicas de Agrupamento | - | [YouTube](https://youtu.be/hEC-ItMIlgo) | [Notebook](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/jupyterNotebook/lab07/07_lab_IA.ipynb) |
 | #12 | Redução de dimensionalidade: PCA | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2011%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/FJHaO51GQGk) | - |
 | #13 | Redução de dimensionalidade: t-SNE | [Slide](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/slides/AULA%2012%20%20-%20INTELIGENCIA%20ARTIFICIAL.pdf) | [YouTube](https://youtu.be/VNkV4zlD5RQ) | - |
@@ -190,4 +190,3 @@ Os materiais da disciplina estão organizados por unidades temáticas. Cada aula
 4. GOODFELLOW, Ian; BENGIO, Yoshua; COURVILLE, Aaron. *Deep Learning*. Cambridge: MIT Press, 2016. [Livro online](https://www.deeplearningbook.org/).
 
 5. SCULLEY, D. et al. Hidden Technical Debt in Machine Learning Systems. In: *Advances in Neural Information Processing Systems (NeurIPS)*, 2015, p. 2503–2511. [Link](https://research.google/pubs/hidden-technical-debt-in-machine-learning-systems/).
-
