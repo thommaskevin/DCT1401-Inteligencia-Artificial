@@ -73,9 +73,6 @@ Ao final da disciplina, espera-se que os estudantes sejam capazes de:
 Os materiais da disciplina estão organizados por unidades temáticas. Cada aula pode disponibilizar apresentações, videoaulas, notebooks e materiais complementares. O dataset para cada aluno está disponível no  [link](https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/Dataset%20Inteligencia%20Artificial.xlsx).
 
 
-
- 
-https://github.com/thommaskevin/DCT1401-Inteligencia-Artificial/blob/main/docs/atividades/Dataset%20Inteligencia%20Artificial.xlsx
 ### Legenda dos materiais
 
 | Recurso | Descrição |
